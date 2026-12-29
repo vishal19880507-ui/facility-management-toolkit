@@ -1,3 +1,5 @@
+/* Fix: isolate app state from browser globals (including window.location). */
+(function () {
 'use strict';
 const C=window.FMT,S=C.schemas,KEY='fmt.workspace.v1';
 const $=id=>document.getElementById(id), el=(tag,opts={})=>Object.assign(document.createElement(tag),opts);
@@ -72,3 +74,5 @@ window.addEventListener('storage',e=>{if(e.key===KEY){storageError='Workspace ch
 render();
 if('serviceWorker' in navigator&&locationIsSecure())navigator.serviceWorker.register('./sw.js').catch(()=>{});
 function locationIsSecure(){return window.location.protocol==='https:'||window.location.hostname==='localhost'||window.location.hostname==='127.0.0.1';}
+
+})();
