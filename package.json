@@ -1,0 +1,16 @@
+{
+  "name": "facility-management-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependency-free browser-based facility operations toolkit",
+  "author": "Vishal Tiwari",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/core.test.cjs tests/ui-smoke.test.cjs",
+    "test:browser": "node tests/browser.test.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vishal19880507-ui/facility-management-toolkit.git"
+  }
+}

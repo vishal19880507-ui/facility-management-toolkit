@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An open-source toolkit for everyday facility operations.">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Facility Management Toolkit</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="core.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="layout">
+<aside id="sidebar">
+<div class="brand"><span class="brand-icon">F<span>↗</span></span><div>Facility<span> MANAGEMENT TOOLKIT</span></div></div>
+<nav id="nav" aria-label="Main navigation"></nav>
+<div class="side-bottom"><span class="online-dot"></span> Local workspace<br><small>v1.0.0 · Open source</small></div>
+</aside>
+<div class="workspace">
+<header class="topbar"><button id="menu" class="icon-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="crumb">Workspace <span> / </span><strong id="crumb">Overview</strong></div><div class="top-right"><label class="location-label" for="location">Location</label><select id="location"></select><button id="quickBackup" class="secondary">Backup</button></div></header>
+<main id="main" tabindex="-1"><div id="content"></div></main>
+<footer>Facility Management Toolkit · Vishal Tiwari · MIT License</footer>
+</div></div>
+<dialog id="editor"><form id="recordForm"><div class="dialog-head"><h2 id="dialogTitle"></h2><button type="button" id="closeEditor" class="icon-btn" aria-label="Close">×</button></div><div id="fields" class="fields"></div><div id="formError" role="alert"></div><div class="dialog-actions"><button type="button" id="cancelEditor" class="secondary">Cancel</button><button type="submit" class="primary">Save record</button></div></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="restoreFile" accept=".json,application/json" hidden>
+</body></html>
